@@ -1,5 +1,12 @@
 # Overview
 
+## 0.2.3
+
+### Resolved Issues
+
+* Upgrade kaminari gem dependency from 1.1.1 to 1.2.2
+* Upgrade liquid gem dependency from 4.0.0 to 5.4.0
+
 ## 0.2.0
 
 ### Resolved Issues
